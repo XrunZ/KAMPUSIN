@@ -1,13 +1,21 @@
 # ── Environment & Secrets ─────────────────────────────────────────
 .env
-.env.local
-.env.*.local
-backend/.env
-frontend/.env.local
+.env.*
+*.env
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env*.example
+*.pem
+*.key
+*.cert
+*.crt
 
 # ── Go ────────────────────────────────────────────────────────────
 /backend/bin/
 /backend/api
+backend/api
+*.test
 /backend/api.log
 *.log
 

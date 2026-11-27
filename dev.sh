@@ -12,7 +12,7 @@ PGLOG="$HOME/.local/share/kampusin-pg/postgresql.log"
 PGSOCKET="$HOME/.local/run/kampusin-pg"
 PGPORT=5432
 
-export PATH=$PATH:/home/xrunz/.local/go/bin:/usr/lib/postgresql/18/bin:/usr/lib/postgresql/17/bin
+export PATH=$PATH:$HOME/.local/go/bin:/usr/lib/postgresql/18/bin:/usr/lib/postgresql/17/bin
 
 # ── PostgreSQL ────────────────────────────────────────────────
 echo "🐘 Memulai PostgreSQL..."

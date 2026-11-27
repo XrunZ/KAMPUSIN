@@ -28,16 +28,16 @@ type Config struct {
 // Load membaca environment variable dan memvalidasi nilai yang wajib ada.
 func Load() (*Config, error) {
 	cfg := &Config{
-		Env:                 env("APP_ENV", "development"),
-		HTTPAddr:            env("HTTP_ADDR", ":8080"),
-		DatabaseURL:         os.Getenv("DATABASE_URL"),
-		JWTSecret:           os.Getenv("JWT_SECRET"),
-		AccessTokenTTL:      envDuration("ACCESS_TOKEN_TTL", 15*time.Minute),
-		RefreshTokenTTL:     envDuration("REFRESH_TOKEN_TTL", 30*24*time.Hour),
-		FrontendOrigin:      env("FRONTEND_ORIGIN", "http://localhost:3000"),
-		TrustProxy:   envBool("TRUST_PROXY", false),
-		GeminiAPIKey: os.Getenv("GEMINI_API_KEY"),
-		GeminiModel:  env("GEMINI_MODEL", "gemini-3-flash-preview"),
+		Env:             env("APP_ENV", "development"),
+		HTTPAddr:        env("HTTP_ADDR", ":8080"),
+		DatabaseURL:     os.Getenv("DATABASE_URL"),
+		JWTSecret:       os.Getenv("JWT_SECRET"),
+		AccessTokenTTL:  envDuration("ACCESS_TOKEN_TTL", 15*time.Minute),
+		RefreshTokenTTL: envDuration("REFRESH_TOKEN_TTL", 30*24*time.Hour),
+		FrontendOrigin:  env("FRONTEND_ORIGIN", "http://localhost:3000"),
+		TrustProxy:      envBool("TRUST_PROXY", false),
+		GeminiAPIKey:    os.Getenv("GEMINI_API_KEY"),
+		GeminiModel:     env("GEMINI_MODEL", "gemini-3-flash-preview"),
 	}
 
 	if cfg.DatabaseURL == "" {

@@ -11,7 +11,7 @@ description: Build and maintain the KAMPUSIN Go REST API backend. Use when worki
 
 ## Stack
 
-- Go 1.27 (binary di `/home/xrunz/.local/go/bin/go`)
+- Go 1.27 (binary di `~/.local/go/bin/go` atau `go` pada PATH)
 - `pgx/v5` — driver PostgreSQL
 - `golang-jwt/jwt/v5` — JWT auth
 - `golang.org/x/crypto` — bcrypt
@@ -30,7 +30,7 @@ Cara termudah: `bash dev.sh` dari root repository (menyalakan PostgreSQL, backen
 ## Commands
 
 ```bash
-export PATH=$PATH:/home/xrunz/.local/go/bin
+export PATH=$PATH:$HOME/.local/go/bin
 cd backend
 go run ./cmd/api          # dev server :8080
 go build -o api ./cmd/api # compile
