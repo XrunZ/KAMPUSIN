@@ -130,9 +130,7 @@ Test backend saat ini mencakup `authx`, `httpx`, middleware HTTP (termasuk rate 
 | `DATABASE.md` | Skema tabel, constraint, index, dan data seed |
 | `API_SPEC.md` | Kontrak REST API yang benar-benar berjalan |
 | `DESIGN.md` | Sistem desain biru modern (warna, tipografi, komponen) |
-| `DESIGN_SYSTEM.md` | Ringkasan token desain |
 | `ROADMAP.md` | Status pengerjaan dan rencana berikutnya |
-| `WEB_CREDENTIALS_AND_HIGHLIGHTS.md` | URL lokal, akun demo, dan highlight fitur |
 | `PITCHING.md` | Materi pitching produk |
 
 ---

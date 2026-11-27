@@ -225,7 +225,7 @@ Bukan jumlah pendaftar, tapi **bookmark yang dibuka kembali sebelum tenggat**. I
 ## Lampiran C — Catatan Teknis untuk Penguji
 
 - Stack: Next.js 16.4 (App Router, Turbopack), TypeScript strict, Tailwind CSS v4, Go 1.27, PostgreSQL 18.
-- Backend: `chi` router, `pgx` untuk database, `golang-jwt` untuk token, `bcrypt` untuk password.
+- Backend: `net/http` ServeMux, `pgx` untuk database, `golang-jwt` untuk token, `bcrypt` untuk password.
 - 6 file test backend mencakup middleware rate limit, validasi, dan service.
 - Pemeriksaan yang tersedia: `gofmt`, `go vet ./...`, `go test ./...`, `npm run lint`, `npx tsc --noEmit`, `npm run build`.
 - Menjalankan seluruh stack: `bash dev.sh` atau `docker compose up --build`.

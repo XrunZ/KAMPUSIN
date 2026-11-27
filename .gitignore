@@ -7,6 +7,7 @@ frontend/.env.local
 
 # ── Go ────────────────────────────────────────────────────────────
 /backend/bin/
+/backend/api
 /backend/api.log
 *.log
 
