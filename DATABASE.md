@@ -1,4 +1,4 @@
-# DATABASE.md — Model Data PostgreSQL
+# DATABASE.md: Model Data PostgreSQL
 
 Skema ini adalah kondisi aktual setelah migrasi `0001`–`0005`. Semua migrasi di-embed ke binary dan dijalankan berurutan saat API start.
 
@@ -95,8 +95,8 @@ Data awal:
 
 Index:
 
-- `opportunities_status_deadline_idx (status, deadline_at)` — katalog publik dan urutan tenggat.
-- `opportunities_category_status_idx (category_id, status)` — filter kategori.
+- `opportunities_status_deadline_idx (status, deadline_at)`: katalog publik dan urutan tenggat.
+- `opportunities_category_status_idx (category_id, status)`: filter kategori.
 
 Aturan akses data:
 
@@ -140,7 +140,7 @@ Primary key gabungan `(user_id, category_id)`. Dipakai sebagai dasar rekomendasi
 Index:
 
 - `tasks_user_due_idx (user_id, due_at)`.
-- `tasks_user_source_key` — unique parsial `(user_id, source_opportunity_id) WHERE source_opportunity_id IS NOT NULL`. Mencegah tugas saran ganda untuk peluang yang sama saat kalender dimuat berulang.
+- `tasks_user_source_key`: unique parsial `(user_id, source_opportunity_id) WHERE source_opportunity_id IS NOT NULL`. Mencegah tugas saran ganda untuk peluang yang sama saat kalender dimuat berulang.
 
 ## 10. Relasi ringkas
 

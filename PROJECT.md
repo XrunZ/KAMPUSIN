@@ -1,4 +1,4 @@
-# PROJECT.md — Konteks Produk
+# PROJECT.md: Konteks Produk
 
 ## 1. Identitas produk
 
@@ -34,9 +34,9 @@ Menjaga kualitas informasi: menambah peluang, mengarsipkan yang kedaluwarsa, men
 
 ## 4. Nilai utama produk
 
-1. **Temukan** — katalog peluang dengan pencarian, filter kategori, dan urutan tenggat terdekat.
-2. **Kelola** — bookmark, kalender tenggat, checklist berkas, dan pengingat dalam aplikasi.
-3. **Berkembang** — rekomendasi berbasis minat dan program studi, serta asisten Pandu untuk konsultasi.
+1. **Temukan**: katalog peluang dengan pencarian, filter kategori, dan urutan tenggat terdekat.
+2. **Kelola**: bookmark, kalender tenggat, checklist berkas, dan pengingat dalam aplikasi.
+3. **Berkembang**: rekomendasi berbasis minat dan program studi, serta asisten Pandu untuk konsultasi.
 
 ## 5. Modul produk (yang berjalan)
 
@@ -83,7 +83,7 @@ Bila pengguna belum mengisi minat, beranda menampilkan peluang terbaru sebagai g
 - Model: Google Gemini (`GEMINI_MODEL`, default `gemini-3-flash-preview`).
 - **Prompt adaptif**: pesan ≤ 80 karakter dijawab singkat tanpa injeksi data; pertanyaan substantif mendapat konteks profil dan peluang terbit yang relevan.
 - Kategori pertanyaan dideteksi dari kata kunci (beasiswa, lomba, magang, course, organisasi, seminar) untuk menyaring konteks peluang.
-- Hanya peluang berstatus `published` yang boleh masuk konteks — draf dan arsip tidak boleh bocor lewat jawaban AI.
+- Hanya peluang berstatus `published` yang boleh masuk konteks; draf dan arsip tidak boleh bocor lewat jawaban AI.
 - Rate limit 12 request/menit per IP.
 - Bila `GEMINI_API_KEY` kosong, endpoint chat tidak didaftarkan dan fitur nonaktif.
 

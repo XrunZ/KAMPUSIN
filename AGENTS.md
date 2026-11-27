@@ -1,4 +1,4 @@
-# AGENTS.md — Instructions for AI Coding Agents
+# AGENTS.md: Petunjuk AI Coding Agent
 
 Dokumen ini wajib dibaca sebelum melakukan perubahan pada repository KAMPUSIN.
 

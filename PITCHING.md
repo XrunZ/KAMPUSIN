@@ -1,232 +1,189 @@
-# KAMPUSIN — Materi Pitching
+# KAMPUSIN: Materi Presentasi dan Demo Produk
 
-> **Satu pintu peluang & deadline mahasiswa.**
-> Dokumen ini disusun dari kondisi aplikasi yang berjalan saat ini (`localhost:3000` + `localhost:8080`), bukan dari rencana. Semua fitur yang disebut di sini bisa langsung didemokan.
-
----
-
-## Ringkasan 30 detik
-
-Mahasiswa kehilangan peluang bukan karena tidak mampu, tapi karena informasinya tersebar di grup WhatsApp, poster Instagram, dan tautan mati tanpa tanggal tenggat. KAMPUSIN memusatkan lomba, beasiswa, course, magang, seminar, dan rekrutmen UKM dalam satu direktori terkurasi, lalu mengubah peluang yang disimpan menjadi kalender tenggat dan checklist berkas. Katalognya terbuka tanpa akun — hambatan masuk nol untuk mahasiswa yang cuma ingin melihat.
+> Satu direktori peluang dan kalender tenggat mahasiswa.
+> Dokumen ini disusun berdasarkan aplikasi yang berjalan nyata di lingkungan lokal (`localhost:3000` dan `localhost:8080`). Seluruh alur kerja yang dijabarkan siap didemokan langsung.
 
 ---
 
-## Slide 1 — Masalah
+## Ringkasan 30 Detik
 
-**Judul: Informasinya ada, tapi tidak pernah sampai.**
-
-- Info lomba, beasiswa, dan seminar tersebar di banyak kanal: grup chat, poster, akun organisasi, website fakultas.
-- Poster biasanya tanpa tanggal tenggat yang jelas, atau tautannya sudah mati saat dibuka.
-- Mahasiswa baru tidak tahu harus mulai mencari dari mana.
-- Akibatnya bukan "tidak ada peluang", tapi **peluang yang terlewat** dan **berkas yang telat disiapkan**.
-
-> Catatan pembicara: mulai dari satu cerita konkret — "kamu tahu lomba itu sehari setelah pendaftaran ditutup". Audiens mahasiswa akan langsung mengangguk.
+Mahasiswa kerap kehilangan peluang bukan karena kurang berprestasi, melainkan karena informasi tersebar di grup obrolan, poster visual tanpa tenggat jelas, dan tautan mati. KAMPUSIN mengumpulkan lomba, beasiswa, pelatihan, magang, seminar, dan rekrutmen komunitas kampus dalam satu direktori terkurasi. Peluang yang disimpan otomatis terhubung ke kalender tenggat dan checklist persiapan berkas. Katalog dapat dijelajahi langsung tanpa kewajiban membuat akun.
 
 ---
 
-## Slide 2 — Solusi
+## Slide 1: Masalah Informasi Kegiatan Kampus
 
-**Judul: Satu direktori, satu kalender, satu tempat menyimpan.**
+**Judul: Informasinya ada, tetapi terlewat.**
 
-Tiga langkah yang benar-benar ada di aplikasi:
+- Pengumuman lomba, beasiswa, dan workshop tersebar di aneka kanal: story media sosial, grup chat jurusan, dan web fakultas.
+- Poster publikasi kerap tidak mencantumkan tanggal batas akhir pendaftaran secara terstruktur.
+- Mahasiswa baru kesulitan memetakan organisasi atau kegiatan yang relevan dengan minat mereka.
+- Dampak nyata: mahasiswa baru mengetahui keberadaan kegiatan tepat saat pendaftaran sudah ditutup.
 
-| Langkah | Yang terjadi di aplikasi |
+> Catatan pembicara: awali dengan studi kasus sederhana, misalnya pengalaman mahasiswa yang mengetahui info lomba teknologi satu hari setelah masa submisi berakhir.
+
+---
+
+## Slide 2: Pendekatan Solusi KAMPUSIN
+
+**Judul: Satu direktori, satu kalender, satu alur persiapan.**
+
+Tiga tahap interaksi utama pada aplikasi:
+
+| Tahap | Fungsionalitas Aplikasi |
 |---|---|
-| **Temukan** | Katalog publik berisi 6 kanal: Lomba, Beasiswa, Course, Magang, Seminar & Workshop, UKM & Organisasi. Bisa dicari, difilter, dan diurutkan berdasarkan tenggat terdekat. |
-| **Simpan** | Bookmark peluang. Bookmark otomatis masuk kalender tenggat. |
-| **Siapkan** | Checklist tugas "Siapkan berkas: …" dibuat otomatis dari peluang yang tenggatnya minggu ini. |
+| **Eksplorasi** | Katalog publik dengan 6 kategori: Lomba, Beasiswa, Pelatihan, Magang, Seminar, dan Organisasi. Dilengkapi pencarian kata kunci, filter, dan pengurutan tenggat terdekat. |
+| **Penyimpanan** | Bookmark peluang yang diinginkan. Data otomatis terhubung ke kalender tenggat mahasiswa. |
+| **Persiapan** | Checklist tugas persiapan berkas otomatis dibentuk untuk peluang yang mendekati tenggat. |
 
-> Catatan pembicara: tekankan bahwa katalog bisa dibuka **tanpa login**. Login hanya diminta saat pengguna ingin menyimpan dan memantau.
-
----
-
-## Slide 3 — Demo Langsung (5 menit)
-
-Urutan demo yang sudah terbukti jalan:
-
-1. **Landing page** — perhatikan angka live: jumlah peluang aktif, jumlah kategori, dan daftar tenggat terdekat. Angka ini diambil langsung dari database, bukan hardcode.
-2. **Eksplorasi tanpa login** — cari "beasiswa", filter kategori, ganti urutan ke tenggat terdekat. Buka satu detail peluang: penyelenggara, lokasi, tenggat, deskripsi, tautan resmi.
-3. **Daftar / masuk** sebagai mahasiswa demo.
-4. **Bookmark satu peluang** yang tenggatnya dekat.
-5. **Buka Kalender & Pengingat** — peluang tadi muncul di kalender bulanan, panel tenggat terdekat, dan checklist berkas otomatis.
-6. **Beranda** — rekomendasi muncul sesuai minat dan program studi yang diisi di profil, lengkap dengan alasan singkat kenapa peluang itu direkomendasikan.
-7. **Pandu AI** — tanya "beasiswa buat mahasiswa semester 4 Teknik Informatika apa saja?" dan tunjukkan jawabannya memakai konteks profil.
-8. **Admin** — login admin, tunjukkan ringkasan katalog (terbit / draf / arsip / pengguna / bookmark), lalu tambah satu peluang baru dan tunjukkan langsung muncul di katalog publik.
-
-> Catatan pembicara: siapkan satu peluang baru untuk ditambahkan saat demo. Efek "saya baru mengetik ini, dan sekarang muncul di halaman publik" adalah momen paling meyakinkan.
+> Catatan pembicara: garis bawahi bahwa katalog terbuka untuk umum tanpa login. Autentikasi hanya dibutuhkan saat mahasiswa ingin menyimpan atau mengelola jadwal.
 
 ---
 
-## Slide 4 — Untuk Siapa
+## Slide 3: Skenario Demo Langsung (5 Menit)
 
-**Mahasiswa baru (semester 1–2)**
-Belum tahu UKM dan kegiatan apa yang ada. Butuh direktori yang bisa dijelajah tanpa komitmen membuat akun.
+Alur verifikasi yang dapat dijalankan secara langsung:
 
-**Mahasiswa aktif**
-Sudah tahu mau cari apa, tapi butuh menyaring dan memantau tenggat. Ini pengguna inti bookmark + kalender.
-
-**Organisasi & panitia**
-Butuh menjangkau mahasiswa yang tepat tanpa bergantung pada algoritma media sosial.
-
-> Catatan pembicara: jangan klaim sudah ada puluhan ribu pengguna. Yang jujur dan kuat: "kami sudah memvalidasi tiga kebutuhan ini dan ketiganya sudah punya alur di aplikasi."
-
----
-
-## Slide 5 — Yang Sudah Jalan
-
-Bagian ini adalah pembeda antara pitch dan proposal. Semua di bawah ini **sudah berfungsi**, bukan rencana.
-
-**Untuk mahasiswa**
-- Katalog publik dengan pencarian, filter 6 kategori, urutan terbaru / tenggat terdekat, dan pagination.
-- Halaman detail peluang yang bisa dibaca tanpa akun.
-- Registrasi, login, sesi aman, dan ganti password.
-- Bookmark peluang.
-- Beranda ringkasan: jumlah peluang tersimpan, deadline minggu ini, rekomendasi, dan peluang yang sedang dipantau.
-- Kalender tenggat bulanan + pengingat mundur + checklist persiapan berkas.
-- Halaman Komunitas & Organisasi untuk rekrutmen UKM.
-- Profil: program studi, semester, minat, bio.
-- **Pandu AI**: asisten berbasis Gemini yang menjawab dengan konteks profil dan katalog. Prompt-nya adaptif — pesan pendek dijawab singkat, pertanyaan serius dijawab lengkap.
-
-**Untuk admin**
-- Dashboard statistik katalog: peluang terbit, draf, arsip, jumlah pengguna, jumlah bookmark, dan peluang yang tenggatnya mendekat.
-- CRUD peluang lengkap, termasuk arsip dan hapus permanen.
-- CRUD kategori.
-- Manajemen pengguna: ubah data, ubah role, reset password, hapus akun.
-
-**Untuk sistem**
-- Autentikasi JWT (access token 15 menit, refresh token 30 hari) dengan password di-hash bcrypt.
-- Otorisasi berbasis role di backend — bukan sekadar menyembunyikan tombol di frontend.
-- Rate limit: login 10 percobaan/menit, registrasi 5/menit, chat AI 12 pesan/menit.
-- Security header (CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy) dan request ID di setiap respons.
-- Health check `/healthz` dan `/readyz`, graceful shutdown, migrasi database otomatis saat start.
+1. **Halaman Publik**: Tunjukkan statistik langsung jumlah peluang aktif, total kategori, dan tenggat terdekat yang diambil dari database.
+2. **Eksplorasi Tanpa Akun**: Cari kata kunci "beasiswa", pilih filter kategori, lalu urutkan berdasarkan tenggat terdekat. Buka halaman detail untuk memeriksa jadwal, penyelenggara, dan tautan resmi.
+3. **Autentikasi**: Masuk menggunakan akun mahasiswa demo.
+4. **Bookmark Peluang**: Simpan satu peluang dengan tenggat terdekat.
+5. **Kalender Produktivitas**: Buka halaman produktivitas untuk melihat peluang tersebut di kalender bulanan serta checklist tugas berkas.
+6. **Dashboard Mahasiswa**: Periksa daftar rekomendasi yang menyesuaikan program studi dan minat di profil.
+7. **Pandu AI**: Ajukan pertanyaan konsultasi (misal: "rekomendasi lomba untuk mahasiswa Teknik Informatika semester 4") dan perhatikan respons berbasis konteks.
+8. **Area Admin**: Masuk ke akun administrator untuk memperlihatkan metrik katalog, membuat peluang baru, dan membuktikan pembaruan instan pada katalog publik.
 
 ---
 
-## Slide 6 — Arsitektur (versi satu slide)
+## Slide 4: Target Pengguna
 
-```
-Next.js 16 App Router (Server Components + Server Actions)
-        │  fetch JSON
+**Mahasiswa Baru (Semester 1 dan 2)**
+Mengeksplorasi UKM, komunitas, dan kegiatan kampus tanpa komitmen membuat akun sejak hari pertama.
+
+**Mahasiswa Aktif**
+Menyaring peluang yang relevan dengan spesialisasi akademik, mengelola jadwal seleksi, dan memantau tenggat berkas.
+
+**Penyelenggara dan Organisasi Kampus**
+Menjangkau mahasiswa sasaran secara presisi tanpa ketergantungan pada algoritma distribusi media sosial.
+
+---
+
+## Slide 5: Fitur yang Telah Beroperasi
+
+Seluruh kapabilitas berikut telah diuji dan berfungsi penuh pada codebase:
+
+**Fitur Mahasiswa**
+- Katalog publik: pencarian, filter 6 kategori, sorting tenggat, dan navigasi halaman.
+- Halaman detail peluang terbuka tanpa kewajiban login.
+- Manajemen sesi: registrasi, login, proteksi sesi via cookie, dan pembaruan password.
+- Sistem bookmark peluang dan sinkronisasi kalender.
+- Dashboard ringkasan: tenggat pekan ini, peluang tersimpan, dan rekomendasi minat.
+- Kalender bulanan dan checklist berkas otomatis.
+- Direktori komunitas dan rekrutmen organisasi.
+- Profil akademik: pengisian jurusan, semester, bio, dan multi-kategori minat.
+- Pandu AI: asisten terintegrasi Gemini yang membaca profil dan katalog terbitan.
+
+**Fitur Administrator**
+- Dashboard metrik: peluang terbit, draf, arsip, total user, bookmark aktif, dan tenggat mendekat.
+- Siklus hidup peluang: buat baru, sunting, arsip (soft-delete), dan hapus permanen.
+- Pengelolaan kategori kegiatan.
+- Tata kelola akun pengguna: penyesuaian role, reset password, dan penghapusan akun.
+
+**Keandalan Sistem**
+- Autentikasi JWT HS256 (15 menit) dan rotasi refresh token SHA-256 (30 hari).
+- Penegakan otorisasi role berbasis backend middleware.
+- Pembatasan rate limit IP pada endpoint autentikasi dan chat AI.
+- Security headers (CSP, X-Frame-Options, X-Content-Type-Options) dan pelacakan Request ID.
+- Health check `/healthz` dan `/readyz` serta migrasi database otomatis saat inisialisasi.
+
+---
+
+## Slide 6: Arsitektur Sistem
+
+```text
+Next.js 16 App Router (Server Components & Server Actions)
+        │  Permintaan REST JSON
         ▼
-Go REST API — modular monolith
+Go REST API (Modular Monolith)
 auth · users · opportunities · categories · bookmarks · tasks · recommendations · chat · admin
-        │  pgx (parameterized query)
+        │  Driver pgx (Parameterized Query)
         ▼
-PostgreSQL 18 — migrasi versioned, dijalankan otomatis saat start
+PostgreSQL 18 (Migrasi Terversi & Dijalankan Otomatis)
 ```
 
-Tiga keputusan yang layak disebut:
-
-1. **Server Components secara default.** Halaman katalog dan dashboard dirender di server, jadi data sampai ke pengguna tanpa spinner dan tanpa membocorkan token ke browser.
-2. **Data fetching resilien.** Beranda memuat rekomendasi, peluang terbaru, dan bookmark secara paralel; satu endpoint gagal tidak membuat seluruh halaman blank.
-3. **Modular monolith, bukan microservices.** Satu deployment, batas modul jelas. Ini pilihan sadar untuk ukuran tim dan tahap produk sekarang.
+Tiga poin arsitektur penting:
+1. **Server Components Default**: Pengambilan data dilakukan di server sehingga antarmuka tiba dalam bentuk utuh tanpa eksposur rahasia token ke peramban.
+2. **Pengambilan Data Resilien**: Penggunaan `Promise.allSettled` pada antarmuka memastikan kegagalan endpoint sekunder tidak merusak tampilan utama.
+3. **Modular Monolith**: Struktur domain terpisah di Go mempermudah pengembangan, pengujian, dan deployment tanpa kompleksitas microservices.
 
 ---
 
-## Slide 7 — Kenapa Bukan Sekadar Grup WhatsApp
+## Slide 7: Perbandingan dengan Saluran Informasi Umum
 
-| | Grup chat / poster | KAMPUSIN |
+| Aspek | Grup Chat atau Poster Medsos | KAMPUSIN |
 |---|---|---|
-| Pencarian | Scroll manual | Cari + filter kategori |
-| Tenggat | Sering tidak ada | Field wajib, diurutkan, masuk kalender |
-| Tautan | Mati setelah beberapa bulan | Tersimpan di detail peluang |
-| Relevansi | Tergantung siapa yang kirim | Rekomendasi dari minat + prodi |
-| Akurasi | Tidak ada yang memverifikasi | Dikurasi admin, ada draf & arsip |
-
-> Catatan pembicara: jangan menyerang organisasi. Framing-nya "melengkapi kanal yang sudah ada", bukan menggantikan.
+| Penelusuran | Gulir manual dan rentan tertimbun | Pencarian instan dan filter kategori |
+| Tanggal Tenggat | Kerap terlewat atau tidak jelas | Terstruktur, terurut, dan masuk kalender |
+| Tautan Pendaftaran | Rentan kedaluwarsa atau hilang | Tersimpan rapi di halaman detail |
+| Relevansi Sasaran | Bergantung pada pengirim pesan | Rekomendasi terarah berdasarkan minat dan jurusan |
+| Verifikasi Data | Tanpa kurasi resmi | Kurasi admin dengan status draf dan arsip |
 
 ---
 
-## Slide 8 — Model Keberlanjutan
+## Slide 8: Keberlanjutan Produk
 
-Jujur di tahap ini: aplikasi belum punya monetisasi. Yang sudah ada adalah fondasi untuk tiga jalur:
+Fokus saat ini adalah memvalidasi retensi mahasiswa (dari menyimpan peluang hingga kembali membuka kalender sebelum tenggat). Arah keberlanjutan yang disiapkan:
 
-1. **Kemitraan penyelenggara** — organisasi/penerbit lomba membayar untuk peluang yang terverifikasi dan tampil terkurasi.
-2. **Layanan kampus** — kampus/fakultas memakai KAMPUSIN sebagai portal kegiatan resmi.
-3. **Fitur premium mahasiswa** (nanti) — scholarship explorer dengan filter IPK/semester/prodi, learning path, dan ekspor kalender.
-
-> Catatan pembicara: jika ditanya "dari mana duitnya", jawab bahwa prioritas sekarang adalah membuktikan retensi (bookmark → kembali membuka kalender), bukan revenue. Itu jawaban yang matang, bukan jawaban yang mengelak.
+1. **Kemitraan Penyelenggara**: Akses publikasi terkurasi untuk institusi mitra dan sponsor lomba.
+2. **Integrasi Kampus**: Penerapan sebagai direktori resmi kegiatan kemahasiswaan tingkat fakultas atau universitas.
+3. **Fitur Ekstensi Mahasiswa**: Pengembangan fitur lanjutan seperti penjelajah beasiswa berbasis IPK dan ekspor kalender kegiatan.
 
 ---
 
-## Slide 9 — Yang Belum Ada (dan kami tidak mengklaimnya)
+## Slide 9: Batasan Transparan Ruang Lingkup
 
-Bagian ini justru menaikkan kredibilitas.
+Transparansi batasan teknis saat ini:
 
-- **Pengingat lintas kanal (email/chat)** — belum ada. Pengingat saat ini berjalan di dalam aplikasi: lonceng, kalender, dan checklist tugas.
-- **Rekomendasi semantik** — rekomendasi sekarang berbasis pencocokan kategori dan minat, bukan embedding. Kami sengaja tidak menyebutnya "AI pintar".
-- **Pencarian tim lomba, scholarship explorer, learning path** — masuk roadmap, belum dibangun.
-- **Data katalog saat ini adalah data demo** (27 peluang, 6 kategori). Belum ada data produksi dari penyelenggara nyata.
-
-> Catatan pembicara: bagian ini biasanya jadi pertanyaan pertama penguji. Menjawabnya lebih dulu membuat sisa sesi berjalan di atas kakimu sendiri.
+- **Pengingat**: Pengingat beroperasi langsung di dalam aplikasi melalui badge header, panel kalender, dan daftar tugas (tidak menggunakan bot Telegram atau notifikasi email eksternal).
+- **Algoritma Rekomendasi**: Rekomendasi dibangun murni berdasarkan pencocokan kategori minat dan data akademik pengguna, bukan pemodelan semantik embedding.
+- **Katalog Data Awal**: Kumpulan 27 peluang dan 6 kategori merupakan seed data pengujian lokal untuk kebutuhan demonstrasi.
 
 ---
 
-## Slide 10 — Roadmap Berikutnya
+## Slide 10: Rencana Pengembangan
 
-**Jangka pendek**
-- Pengajuan peluang dari organisasi dengan alur persetujuan admin.
-- Ekspor kalender (`.ics`) untuk peluang tersimpan.
+**Jangka Pendek**
+- Formulir pengajuan kegiatan oleh organisasi mitra dengan moderasi admin.
+- Fitur ekspor jadwal ke format kalender universal (`.ics`).
 
-**Jangka menengah**
-- Scholarship explorer dengan filter IPK, semester, dan program studi.
-- Pencarian tim lomba antar mahasiswa dengan minat yang sama.
+**Jangka Menengah**
+- Penjelajah beasiswa spesifik dengan filter parameter akademik.
+- Fasilitas pencarian rekan tim lomba berdasarkan kecocokan minat.
 
-**Jangka panjang**
-- Rekomendasi semantik setelah data dan evaluasi cukup.
-- Learning path yang diturunkan dari peluang yang benar-benar diikuti pengguna.
-
----
-
-## Slide 11 — Penutup
-
-**KAMPUSIN tidak membuat peluang baru. KAMPUSIN memastikan peluang yang sudah ada tidak terlewat.**
-
-Satu direktori. Satu kalender. Satu tempat menyimpan.
-
-> Ajakan: buka `localhost:3000`, jelajahi katalognya tanpa akun, lalu simpan satu peluang dan lihat tenggatnya masuk kalender.
+**Jangka Panjang**
+- Peningkatan pemodelan rekomendasi setelah volume interaksi katalog memadai.
+- Panduan persiapan tahapan lomba terpadu.
 
 ---
 
-## Lampiran A — Akun Demo
+## Lampiran: Kredensial Demo Lokal
 
-Data seed lokal (bukan kredensial produksi):
+Akun pengujian bawaan migrasi `0004_seed_demo_users.sql`:
 
-| Peran | Email | Password |
+| Peran | Alamat Email | Password |
 |---|---|---|
 | Mahasiswa | `mahasiswa@kampusin.dev` | `Student1234!` |
 | Admin | `admin@kampusin.dev` | `Admin1234!` |
 
-
 ---
 
-## Lampiran B — Antisipasi Pertanyaan
+## Panduan Jawaban Pertanyaan Penguji
 
-**"Bedanya dengan Instagram organisasi atau website kampus?"**
-Website kampus mengumumkan, tidak membantu mahasiswa mengelola. Instagram tidak bisa dicari per kategori dan tidak punya tanggal tenggat yang terstruktur. KAMPUSIN menambahkan lapisan pengelolaan di atas informasi yang sudah ada.
+**Mengapa katalog dibuka untuk publik tanpa kewajiban login?**
+Menghilangkan hambatan akses di awal memungkinkan mahasiswa langsung merasakan manfaat informasi. Permintaan login hanya diajukan pada saat nilai fitur dirasakan nyata, yaitu saat mahasiswa memutuskan untuk menyimpan peluang.
 
-**"Kenapa katalog bisa dibuka tanpa login? Nanti tidak ada datanya."**
-Justru sebaliknya. Hambatan masuk nol membuat mahasiswa mau melihat dulu. Login diminta tepat saat mereka ingin menyimpan — di titik itu nilainya sudah terasa.
+**Apakah sistem rekomendasi menggunakan model kecerdasan buatan?**
+Tidak. Rekomendasi bekerja deterministik dengan mencocokkan minat kategori mahasiswa pada profil dengan kategori peluang aktif. Kecerdasan buatan Gemini dialokasikan khusus pada asisten Pandu AI untuk konsultasi interaktif.
 
-**"Rekomendasinya AI atau bukan?"**
-Bukan. Rekomendasi mencocokkan minat dan program studi dengan kategori peluang, lalu menampilkan alasan singkat. AI hanya dipakai di Pandu, dan itu dipisahkan dengan jelas di antarmuka.
-
-**"Kalau data peluangnya salah siapa yang bertanggung jawab?"**
-Setiap peluang punya status draf, terbit, dan arsip, dan hanya bisa diubah admin. Peluang yang salah bisa diarsipkan tanpa menghapus riwayat pengguna yang sudah mem-bookmark.
-
-**"Kenapa Go, bukan Node?"**
-Satu binary, memory kecil, dan concurrency bawaan yang cocok untuk API dengan banyak request baca. Frontend tetap di ekosistem JavaScript supaya tetap satu bahasa di sisi tampilan.
-
-**"Apa metrik keberhasilan kalian?"**
-Bukan jumlah pendaftar, tapi **bookmark yang dibuka kembali sebelum tenggat**. Itu bukti bahwa masalah "peluang terlewat" benar-benar terselesaikan.
-
----
-
-## Lampiran C — Catatan Teknis untuk Penguji
-
-- Stack: Next.js 16.4 (App Router, Turbopack), TypeScript strict, Tailwind CSS v4, Go 1.27, PostgreSQL 18.
-- Backend: `net/http` ServeMux, `pgx` untuk database, `golang-jwt` untuk token, `bcrypt` untuk password.
-- 6 file test backend mencakup middleware rate limit, validasi, dan service.
-- Pemeriksaan yang tersedia: `gofmt`, `go vet ./...`, `go test ./...`, `npm run lint`, `npx tsc --noEmit`, `npm run build`.
-- Menjalankan seluruh stack: `bash dev.sh` atau `docker compose up --build`.
-- Frontend dan backend adalah dua aplikasi terpisah; kontrak API ada di `API_SPEC.md`.
+**Mengapa memilih Go untuk backend dan Next.js untuk frontend?**
+Go menghasilkan executable tunggal yang hemat konsumsi memori dan tangguh menangani konkurensi request katalog. Next.js App Router memberikan ekosistem React modern, rendering server yang cepat, dan kenyamanan penulisan antarmuka berbasis komponen.

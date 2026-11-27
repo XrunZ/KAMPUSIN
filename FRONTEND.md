@@ -1,4 +1,4 @@
-# FRONTEND.md — Next.js + Tailwind CSS
+# FRONTEND.md: Web Client Next.js dan Tailwind CSS
 
 ## 1. Stack
 
@@ -37,14 +37,14 @@
 | `/admin/opportunities` | Admin | Tabel peluang, pencarian, tambah, edit, arsip, hapus permanen. |
 | `/admin/categories` | Admin | Tabel kategori, tambah, edit, hapus. |
 | `/admin/users` | Admin | Pencarian pengguna, ubah identitas, ubah role, reset password, hapus akun. |
-| `/opportunities` | — | Redirect ke `/explore`. |
+| `/opportunities` | N/A | Redirect ke `/explore`. |
 
 Route group:
 
-- `(browse)` — header publik untuk `/explore` dan detail peluang.
-- `(auth)` — layout login/register.
-- `(student)` — `AppShell` + `ChatWidget` melayang.
-- `admin` — `AppShell` dengan navigasi admin.
+- `(browse)`: header publik untuk `/explore` dan detail peluang.
+- `(auth)`: layout login/register.
+- `(student)`: `AppShell` + `ChatWidget` melayang.
+- `admin`: `AppShell` dengan navigasi admin.
 
 ## 4. Struktur direktori
 
@@ -92,10 +92,10 @@ frontend/src/
 
 Setiap halaman data menangani:
 
-- **Loading** — `loading.tsx` per route group.
-- **Empty** — `EmptyState` dengan aksi lanjutan yang relevan.
-- **Error** — `Alert` dengan pesan yang bisa ditindaklanjuti.
-- **Success** — feedback setelah Server Action (mis. bookmark berubah, tugas tersimpan).
+- **Loading**: `loading.tsx` per route group.
+- **Empty**: `EmptyState` dengan aksi lanjutan yang relevan.
+- **Error**: `Alert` dengan pesan yang bisa ditindaklanjuti.
+- **Success**: feedback setelah Server Action (mis. bookmark berubah, tugas tersimpan).
 
 Aturan kecil yang konsisten di UI:
 
@@ -126,10 +126,10 @@ Latar halaman `#f8fafc`; teks utama `#0f172a`. Headline memakai `font-display` (
 
 ## 9. Pola halaman yang dipakai
 
-- **Landing** — header pill melayang, hero dua kolom (headline + kartu statistik katalog live), grid kartu peluang, blok navy untuk alur kurasi, CTA, footer.
-- **Halaman mahasiswa** — `AppShell`: sidebar navy yang bisa diciutkan, header konteks halaman, tombol lonceng pengingat, avatar.
-- **Halaman admin** — shell sama dengan navigasi berbeda dan tabel data padat.
-- **Kartu peluang** — badge kategori berwarna titik, tenggat, penyelenggara, lokasi, ringkasan, aksi detail dan simpan.
+- **Landing**: header pill melayang, hero dua kolom (headline + kartu statistik katalog live), grid kartu peluang, blok navy untuk alur kurasi, CTA, footer.
+- **Halaman mahasiswa**: `AppShell`: sidebar navy yang bisa diciutkan, header konteks halaman, tombol lonceng pengingat, avatar.
+- **Halaman admin**: shell sama dengan navigasi berbeda dan tabel data padat.
+- **Kartu peluang**: badge kategori berwarna titik, tenggat, penyelenggara, lokasi, ringkasan, aksi detail dan simpan.
 
 ## 10. Pandu AI di UI
 

@@ -1,4 +1,4 @@
-# API_SPEC.md — Kontrak REST API
+# API_SPEC.md: Kontrak REST API
 
 Base path: `/api/v1`. Kontrak di bawah adalah endpoint yang **benar-benar berjalan** di `backend/cmd/api/main.go`.
 
@@ -34,7 +34,7 @@ Error:
 | POST | `/auth/login` | Publik | `{ email, password }` |
 | POST | `/auth/refresh` | Publik + refresh token valid | `{ refresh_token }` |
 | POST | `/auth/logout` | Publik + refresh token di body | `{ refresh_token }` → `204` |
-| GET | `/auth/me` | Bearer | — |
+| GET | `/auth/me` | Bearer | N/A |
 
 Aturan validasi:
 
@@ -78,7 +78,7 @@ Query `GET /opportunities`:
 
 | Parameter | Nilai | Default |
 |---|---|---|
-| `q` | kata kunci judul/ringkasan/penyelenggara | — |
+| `q` | kata kunci judul/ringkasan/penyelenggara | Kosong |
 | `category` | kode kategori, mis. `scholarship` | semua |
 | `sort` | `newest` \| `deadline_asc` | `newest` |
 | `page` | integer ≥ 1 | 1 |
@@ -120,11 +120,11 @@ Contoh objek peluang:
 
 | Method | Endpoint | Auth | Body |
 |---|---|---|---|
-| GET | `/profile` | Bearer | — |
+| GET | `/profile` | Bearer | N/A |
 | PATCH | `/profile` | Bearer | `{ full_name, study_program, semester, bio, interests }` |
 | PUT | `/profile/interests` | Bearer | `{ interests: ["competition", "scholarship"] }` |
 | POST | `/profile/password` | Bearer | `{ old_password, new_password }` |
-| GET | `/recommendations` | Bearer | — |
+| GET | `/recommendations` | Bearer | N/A |
 
 Validasi profil: `full_name` minimal 3 karakter, `semester` 0–14, `interests` di-dedupe dan harus kode kategori yang ada.
 

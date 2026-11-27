@@ -1,4 +1,4 @@
-# BACKEND.md — Go REST API
+# BACKEND.md: Panduan Teknis Go REST API
 
 ## 1. Stack
 
@@ -38,10 +38,10 @@ backend/
 
 Pola yang dipakai konsisten:
 
-- `handler.go` — parsing request, validasi format, penulisan response.
-- `service.go` — business logic dan validasi domain.
-- `repository.go` — query database.
-- `model.go` / tipe di service — struktur domain dan DTO.
+- `handler.go`: parsing request, validasi format, penulisan response.
+- `service.go`: business logic dan validasi domain.
+- `repository.go`: query database.
+- `model.go` / tipe di service: struktur domain dan DTO.
 
 Aturan:
 
@@ -86,7 +86,7 @@ REFRESH_TOKEN_TTL=720h
 FRONTEND_ORIGIN=http://localhost:3000
 TRUST_PROXY=false
 
-# Opsional — jika kosong, fitur Pandu dinonaktifkan
+# Opsional: jika kosong, fitur Pandu dinonaktifkan
 GEMINI_API_KEY=
 GEMINI_MODEL=gemini-3-flash-preview
 ```

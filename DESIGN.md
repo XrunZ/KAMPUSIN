@@ -1,4 +1,4 @@
-# DESIGN.md — Sistem Desain KAMPUSIN
+# DESIGN.md: Sistem Desain KAMPUSIN
 
 Identitas visual yang **dipakai saat ini**: biru modern di atas slate bersih. Dokumen ini menggantikan referensi gaya lama; seluruh halaman mengikuti token di bawah.
 
@@ -10,9 +10,9 @@ Sumber kebenaran token: `frontend/src/app/globals.css` (`@theme`). Jika dokumen 
 
 1. **Informasi dulu, dekorasi belakangan.** Setiap kartu harus menjawab: ini apa, dari siapa, kapan tenggatnya, apa aksinya.
 2. **Satu warna aksi.** Hanya biru brand yang dipakai untuk aksi dan status aktif. Warna lain hanya untuk kategori dan peringatan.
-3. **Datar tapi bukan kaku.** Kedalaman dari border tipis, latar slate, dan shadow sangat halus — bukan gradien atau glow.
+3. **Datar tapi bukan kaku.** Kedalaman dari border tipis, latar slate, dan shadow sangat halus, bukan gradien atau glow.
 4. **Bahasa Indonesia lugas.** Tanpa klise marketing, tanpa "unlock potential".
-5. **Kepadatan informasi.** Mahasiswa butuh nama penyelenggara, tenggat, dan aksi — bukan hero kosong.
+5. **Kepadatan informasi.** Mahasiswa butuh nama penyelenggara, tenggat, dan aksi nyata, bukan hero kosong.
 
 ---
 
@@ -80,7 +80,7 @@ Badge kategori memakai pasangan latar lembut + teks gelap + border tipis. Titik 
 Aturan:
 
 - Headline memakai `font-display uppercase` untuk landing dan blok gelap.
-- Judul halaman dalam area aplikasi memakai Inter, bukan Barlow — agar terbaca di ukuran kecil.
+- Judul halaman dalam area aplikasi memakai Inter, bukan Barlow, agar terbaca di ukuran kecil.
 - Label teknis (mis. "KATALOG SAAT INI", "RINGKASAN HARI INI") memakai uppercase 11px dengan tracking lebar.
 - Angka statistik besar memakai `font-display` atau Inter 800–900.
 
@@ -122,8 +122,8 @@ Ukuran: `sm` (`px-3.5 py-1.5 text-xs`) dan `md` (`px-5 py-2.5 text-sm`). Semua t
 
 ### Badge (`ui/badge.tsx`)
 
-- `CategoryBadge` — uppercase, 11px, bold, tracking lebar, pill.
-- `StatusBadge` — selalu menyertakan titik warna + teks; warna bukan satu-satunya penanda.
+- `CategoryBadge`: uppercase, 11px, bold, tracking lebar, pill.
+- `StatusBadge`: selalu menyertakan titik warna + teks; warna bukan satu-satunya penanda.
 
 ### Field (`ui/field.tsx`)
 

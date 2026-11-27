@@ -1,55 +1,53 @@
-# KAMPUSIN — Frontend
+# KAMPUSIN: Web Client (Frontend)
 
-Web client KAMPUSIN: Next.js 16 App Router, React 19, TypeScript strict, Tailwind CSS v4.
+Web client KAMPUSIN dibangun menggunakan Next.js 16 App Router, React 19, TypeScript strict mode, dan Tailwind CSS v4.
 
-## Menjalankan
+## Menjalankan Server Lokal
 
 ```bash
-cp .env.example .env.local   # API_BASE_URL=http://localhost:8080/api/v1
+cp .env.example .env.local   # Konfigurasi API_BASE_URL=http://localhost:8080/api/v1
 npm install
-npm run dev                  # http://localhost:3000
+npm run dev                  # Akses antarmuka di http://localhost:3000
 ```
 
-Backend Go dan PostgreSQL harus berjalan lebih dulu. Dari root repository gunakan `bash dev.sh` untuk menyalakan semuanya.
+Pastikan backend Go dan database PostgreSQL sudah aktif lebih dulu. Dari root repository, gunakan `bash dev.sh` untuk menyalakan database, backend, dan frontend secara bersamaan.
 
-## Perintah
+## Daftar Perintah
 
 ```bash
-npm run dev      # development (Turbopack)
-npm run build    # build produksi
-npm run start    # jalankan hasil build
-npm run lint     # ESLint
-npx tsc --noEmit # typecheck
+npm run dev      # Mode development dengan Turbopack
+npm run build    # Produksi build dan optimasi aset
+npm run start    # Menjalankan server hasil build produksi
+npm run lint     # Pemeriksaan gaya kode ESLint
+npx tsc --noEmit # Pemeriksaan tipe data TypeScript
 ```
 
-## Struktur
+## Struktur Direktori
 
 ```text
 src/
 ├── app/
-│   ├── page.tsx            # landing publik
-│   ├── (auth)/             # login, register
-│   ├── (browse)/           # explore, detail peluang
-│   ├── (student)/          # dashboard, bookmarks, communities,
-│   │                       # productivity, ai-chat, profile
-│   ├── admin/              # dashboard, opportunities, categories, users
-│   ├── actions/            # Server Actions mahasiswa
-│   └── proxy.ts            # middleware: refresh token + guard route
+│   ├── page.tsx            # Halaman landing publik
+│   ├── (auth)/             # Halaman login dan registrasi
+│   ├── (browse)/           # Katalog eksplorasi dan halaman detail peluang
+│   ├── (student)/          # Dashboard, bookmark, komunitas, produktivitas, chat AI, profil
+│   ├── admin/              # Dashboard statistik, kurasi peluang, kategori, pengguna
+│   ├── actions/            # Server Actions mutasi data
+│   └── proxy.ts            # Middleware proteksi route dan rotasi refresh token otomatis
 ├── components/
-│   ├── ui/                 # button, badge, card, field, state, confirm, markdown
-│   ├── layout/             # app-shell, app-header, sidebar-nav, reminder-popover
-│   └── features/           # kartu peluang, chat, kalender, form, filter
+│   ├── ui/                 # Komponen dasar: button, badge, card, field, alert, dialog
+│   ├── layout/             # Shell aplikasi, header, navigasi samping, popover pengingat
+│   └── features/           # Kartu peluang, widget chat, kalender, checklist, filter
 └── lib/
-    ├── api/                # client, endpoints, types
-    ├── auth/               # cookies, jwt, session
-    └── utils/              # format tanggal, kalender, warna kategori, cn
+    ├── api/                # HTTP client, daftar endpoint, tipe data kontrak
+    ├── auth/               # Penanganan cookie, verifikasi JWT, helper sesi
+    └── utils/              # Pemformat tanggal WIB, kalkulasi kalender, styling helper
 ```
 
-## Konvensi
+## Prinsip Implementasi
 
-- Server Components secara default; `"use client"` hanya untuk komponen interaktif.
-- Mutasi data lewat Server Actions, bukan fetch dari komponen klien.
-- Semua path API ada di `src/lib/api/endpoints.ts`.
-- Token sesi disimpan di cookie httpOnly dan tidak pernah dibaca JavaScript klien.
-- Setiap route mendefinisikan `metadata`.
-- Token desain ada di `src/app/globals.css`; panduan lengkap di `../DESIGN.md`.
+- **Server Components Secara Default**: Komponen data fetching dan layout dirender di server. Direktif `"use client"` hanya disematkan pada komponen leaf yang membutuhkan interaktivitas pengguna atau event handler.
+- **Server Actions untuk Mutasi**: Pengiriman form dan manipulasi data menggunakan Server Actions (`"use server"`).
+- **Sentralisasi Endpoint**: Seluruh URL komunikasi backend didefinisikan secara terpusat di `src/lib/api/endpoints.ts`.
+- **Keamanan Cookie Sesi**: Token akses dan refresh token dikelola via cookie `httpOnly`, tidak terekspos ke JavaScript sisi klien.
+- **Konsistensi Desain**: Seluruh token warna, tipografi, dan radius mengikuti deklarasi di `src/app/globals.css` dan panduan di `../DESIGN.md`.

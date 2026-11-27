@@ -1,8 +1,8 @@
-# ROADMAP.md — Status dan Rencana
+# ROADMAP.md: Status dan Rencana Pengembangan
 
 Status per November 2026. Centang berarti fitur sudah berjalan di aplikasi, bukan sekadar direncanakan.
 
-## Phase 0 — Fondasi
+## Phase 0: Fondasi
 
 - [x] Repository frontend dan backend terpisah.
 - [x] Next.js App Router + TypeScript strict + Tailwind CSS v4.
@@ -11,7 +11,7 @@ Status per November 2026. Centang berarti fitur sudah berjalan di aplikasi, buka
 - [x] Format response dan error API.
 - [x] README, dokumentasi teknis, dan perintah pemeriksaan.
 
-## Week 1 — Spesifikasi
+## Week 1: Spesifikasi
 
 - [x] Kebutuhan mahasiswa dan admin.
 - [x] Role dan autentikasi (`student`, `admin`).
@@ -19,7 +19,7 @@ Status per November 2026. Centang berarti fitur sudah berjalan di aplikasi, buka
 - [x] User flow dan acceptance criteria.
 - [x] Prioritas MVP.
 
-## Week 2 — UI/UX dan fondasi UI
+## Week 2: UI/UX dan Fondasi Antarmuka
 
 - [x] Design token Tailwind (`globals.css`).
 - [x] Layout aplikasi: sidebar, header, drawer mobile.
@@ -27,7 +27,7 @@ Status per November 2026. Centang berarti fitur sudah berjalan di aplikasi, buka
 - [x] Halaman login dan register.
 - [x] Loading, empty, dan error state.
 
-## Week 3 — Discovery inti
+## Week 3: Discovery Inti
 
 - [x] CRUD peluang di backend (admin).
 - [x] Daftar dan detail peluang.
@@ -35,7 +35,7 @@ Status per November 2026. Centang berarti fitur sudah berjalan di aplikasi, buka
 - [x] Integrasi frontend dengan API nyata.
 - [x] Bookmark peluang.
 
-## Week 4 — Admin dan rekomendasi
+## Week 4: Admin dan Rekomendasi
 
 - [x] Dashboard admin dengan statistik katalog.
 - [x] CRUD peluang dan kategori.
@@ -43,7 +43,7 @@ Status per November 2026. Centang berarti fitur sudah berjalan di aplikasi, buka
 - [x] Profil, minat, dan ganti password.
 - [x] Rekomendasi berbasis kategori minat + alasan.
 
-## Week 5 — Pengujian dan demo
+## Week 5: Pengujian dan Demo
 
 - [x] Uji alur mahasiswa.
 - [x] Uji alur admin dan otorisasi.
@@ -65,7 +65,7 @@ Status per November 2026. Centang berarti fitur sudah berjalan di aplikasi, buka
 
 ## Tidak termasuk scope
 
-- **Integrasi dan pengingat Telegram** — dibatalkan. Aplikasi tidak memakai bot atau worker notifikasi.
+- **Integrasi dan pengingat Telegram**: dibatalkan. Aplikasi tidak memakai bot atau worker notifikasi.
 - **Role `organizer`** dan pengajuan peluang mandiri oleh organisasi.
 - **Pencarian tim lomba.**
 - **Scholarship explorer** dengan filter IPK/semester/prodi.

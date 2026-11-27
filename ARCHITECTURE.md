@@ -1,4 +1,4 @@
-# ARCHITECTURE.md — Arsitektur Sistem
+# ARCHITECTURE.md: Arsitektur Sistem
 
 ## 1. Gambaran umum
 
@@ -86,12 +86,12 @@ Struktur di `backend/internal/modules/`:
 
 Urutan chain di `cmd/api/main.go`:
 
-1. `RequestID` — ID unik per request, dikembalikan di header `X-Request-Id`.
-2. `SecurityHeaders` — CSP, `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, `Referrer-Policy`.
-3. `LimitBody` — batas payload 1 MB.
-4. `Logger` — log JSON: method, path, status, durasi, request ID.
-5. `Recover` — mencegah panic mematikan proses.
-6. `CORS` — hanya origin `FRONTEND_ORIGIN`.
+1. `RequestID`: ID unik per request, dikembalikan di header `X-Request-Id`.
+2. `SecurityHeaders`: CSP, `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, `Referrer-Policy`.
+3. `LimitBody`: batas payload 1 MB.
+4. `Logger`: log JSON: method, path, status, durasi, request ID.
+5. `Recover`: mencegah panic mematikan proses.
+6. `CORS`: hanya origin `FRONTEND_ORIGIN`.
 
 Rate limit per IP diterapkan pada endpoint sensitif:
 
@@ -110,7 +110,7 @@ Rate limit per IP diterapkan pada endpoint sensitif:
 3. Jika pesan > 80 karakter: ambil profil pengguna dan peluang `published` (maks 10, atau 6 bila kategori terdeteksi).
 4. System prompt disusun: persona dasar, aturan jawaban, lalu konteks data. Untuk pesan pendek, konteks tidak disuntikkan.
 5. Request dikirim ke `https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent` dengan API key di header `x-goog-api-key` (bukan query string, agar tidak bocor di log).
-6. `maxOutputTokens` 1024 untuk pesan pendek dan 8192 untuk pertanyaan substantif — token *thinking* Gemini ikut memakan jatah ini, sehingga anggaran dibuat longgar.
+6. `maxOutputTokens` bernilai 1024 untuk pesan pendek dan 8192 untuk pertanyaan substantif (token *thinking* Gemini ikut memakan jatah ini, sehingga anggaran dibuat longgar).
 7. Respons dibersihkan dari karakter `*` dan spasi berlebih sebelum dikirim ke klien. Jika `finishReason` bernilai `MAX_TOKENS`, jawaban diberi catatan bahwa jawaban terpotong.
 8. Batas waktu: 60 detik pada HTTP client Gemini dan 90 detik pada `WriteTimeout` server, agar generasi panjang tidak gagal di tengah jalan.
 9. Error kuota Gemini (`429`) dipetakan menjadi `429 AI_QUOTA_EXCEEDED` dengan pesan yang bisa ditampilkan di UI, bukan `500`.
